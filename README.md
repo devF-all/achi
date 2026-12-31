@@ -1,22 +1,21 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:07111F,35:102A43,70:087E8B,100:00C9A7&text=par3a&fontColor=EAFBF8&fontSize=72&fontAlignY=42&desc=aka%20linux%20%7C%20curious%20by%20default&descSize=17&descAlignY=64&animation=fadeIn" alt="par3a — aka linux" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:080D18,35:142438,70:12616A,100:00A896&text=par3a&fontColor=E9F7F5&fontSize=76&fontAlignY=42&desc=aka%20linux%20%2F%20somewhere%20between%20curiosity%20and%20 insomnia&descSize=15&descAlignY=65&animation=fadeIn" alt="par3a — aka linux" />
 
 <br/>
 
-<a href="https://github.com/devF-all"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=55D6BE&center=true&vCenter=true&width=520&lines=Cyber+Security+enthusiast;Learning+by+breaking+and+building;Just+here+to+experiment+%26+have+fun" alt="Typing introduction" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1100&color=68CFC0&center=true&vCenter=true&width=560&lines=Cyber+Security+%2F+curiosity;Still+learning.+Still+trying.;Somewhere+online%2C+mostly+quiet." alt="A short introduction" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/BASED_ON-curiosity-102A43?style=flat-square&labelColor=07111F" alt="Based on curiosity" />
-<img src="https://img.shields.io/badge/CODE_FOR-fun-087E8B?style=flat-square&labelColor=07111F" alt="Code for fun" />
-<img src="https://img.shields.io/badge/FOCUS-Cyber_Security-00A896?style=flat-square&labelColor=07111F" alt="Cyber Security" />
+<img src="https://img.shields.io/badge/INTEREST-CYBER_SECURITY-142438?style=flat-square&labelColor=080D18" alt="Interest: Cyber Security" />
+<img src="https://img.shields.io/badge/STATUS-figuring_it_out-12616A?style=flat-square&labelColor=080D18" alt="Status: figuring it out" />
 
 <br/><br/>
 
 <a href="#فارسی">فارسی</a>
-&nbsp; · &nbsp;
-<a href="#english">English</a>
+&nbsp; / &nbsp;
+<a href="#english">ENGLISH</a>
 
 </div>
 
@@ -24,105 +23,140 @@
 
 <div dir="rtl" align="right">
 
-## درباره‌ی من
+## یه معرفی کوتاه
 
-سلام! من **par3a** ام؛ توی بعضی جاها هم با اسم **linux** شناخته می‌شم.
+سلام. من **par3a** ام؛ بعضی جاها هم با اسم **linux** پیدام می‌کنید.
 
-به دنیای کامپیوتر و تکنولوژی علاقه دارم؛ مخصوصاً **امنیت سایبری (Cyber Security)**. از ور رفتن با ابزارها، امتحان کردن چیزهای تازه و سر درآوردن از اینکه پشت صحنه‌ی سیستم‌ها چه خبره خوشم میاد.
+به کامپیوتر و تکنولوژی علاقه دارم، مخصوصاً **Cyber Security**. از کشف کردن چیزهای تازه، ور رفتن با ابزارها و فهمیدن اینکه پشت صحنه‌ی سیستم‌ها چه خبره خوشم میاد.
 
-فعلاً قرار نیست خودمو خیلی جدی بگیرم یا برای همه‌چی نقشه‌ی پنج‌ساله داشته باشم! کد می‌زنم چون دوستش دارم؛ هر چیزی هم که کنجکاوم کنه، می‌تونه شروع یه تجربه‌ی تازه باشه.
+نه داستان خاصی پشتشه، نه برنامه‌ی بزرگی دارم. فعلاً کد می‌زنم، خراب می‌کنم، دوباره از اول می‌سازم و سعی می‌کنم یه چیز جدید یاد بگیرم. بعضی روزها هم فقط به صفحه خیره می‌مونم و هیچ اتفاقی نمی‌افته.
 
-</div>
-
-<div align="center">
-
-<img width="78%" src="https://capsule-render.vercel.app/api?type=rect&color=0:102A43,100:087E8B&height=2&section=header" alt="" />
-
-</div>
-
-<div dir="rtl" align="right">
-
-## جعبه‌ابزار من
-
-چیزهایی که تا الان باهاشون کار کردم یا سر و کله زدم:
+## چیزهایی که باهاشون سر و کله زدم
 
 </div>
 
 <div align="center">
-
-### LANGUAGES
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,ruby,rust,c,cpp,cs&perline=5&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, Python, Ruby, Rust, C, C++ and C sharp" />
-
-### TOOLS & FORMATS
 
 <img src="https://skillicons.dev/icons?i=docker,cmake,bash&perline=3&theme=dark" alt="Docker, CMake and Bash" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/JSON-1B263B?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
-<img src="https://img.shields.io/badge/XML-1B263B?style=for-the-badge&logo=xml&logoColor=white" alt="XML" />
-<img src="https://img.shields.io/badge/Assembly-1B263B?style=for-the-badge&logo=assemblyscript&logoColor=white" alt="Assembly" />
-<img src="https://img.shields.io/badge/Shell-1B263B?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell" />
+<img src="https://img.shields.io/badge/JSON-172536?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
+<img src="https://img.shields.io/badge/XML-172536?style=for-the-badge&logo=xml&logoColor=white" alt="XML" />
+<img src="https://img.shields.io/badge/ASSEMBLY-172536?style=for-the-badge&logo=assemblyscript&logoColor=white" alt="Assembly" />
+<img src="https://img.shields.io/badge/SHELL-172536?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell" />
 
 </div>
 
----
+<div dir="rtl" align="right">
+
+## وضعیت فعلی
+
+فعلاً هدف عجیب‌وغریبی ندارم. هر چیزی که توجهم رو جلب کنه، شاید تبدیل به یه پروژه‌ی کوچیک بشه؛ شاید هم نصفه‌کاره بمونه. خیلی هم قرار نیست به خودم سخت بگیرم.
+
+این ریپو هم بیشتر یه گوشه‌ی شخصی توی GitHubـه؛ نه رزومه‌ست، نه قراره چیزی رو ثابت کنه.
+
+## چند خط از ترمینال
+
+</div>
+
+```bash
+$ whoami
+linux
+
+$ current_status
+trying, somehow.
+
+$ motivation --check
+nothing returned.
+
+$ next_step
+keep going, I guess.
+```
 
 <div dir="rtl" align="right">
 
-## این روزها دنبال چی‌ام؟
+گاهی فقط همین‌قدر؛ سیستم روشنه، ترمینال بازه، ولی آدم دقیقاً نمی‌دونه دنبال چیه.
 
-جواب کوتاه: چیز خاصی!
+## چیزی برای گوش دادن
 
-نه دنبال یه عنوان خفن‌ام، نه ادعای حرفه‌ای بودن دارم. فعلاً می‌خوام تجربه کنم، یاد بگیرم، پروژه‌های کوچیک و عجیب بسازم و ببینم کنجکاوی منو به کجا می‌بره.
-
-## این ریپو چیه؟
-
-اینجا گوشه‌ی کوچیک من توی GitHubـه؛ یه معرفی ساده، نه رزومه‌ی رسمی و نه ویترینِ پر از ادعا. ممکنه کم‌کم چیزهای باحال‌تری بهش اضافه بشه.
+این روزها این ترک هم توی حال‌وهوامه:
 
 </div>
 
 <div align="center">
 
-<img width="78%" src="https://capsule-render.vercel.app/api?type=rect&color=0:087E8B,100:102A43&height=2&section=header" alt="" />
+<a href="https://music.apple.com/us/song/3-33-am-walk-slowed/6766895242">
+  <img src="https://img.shields.io/badge/APPLE_MUSIC-3%3A33_AM_WALK_(SLOWED)-A6B7C8?style=for-the-badge&logo=applemusic&logoColor=white&labelColor=111A27" alt="Listen to 3:33 AM Walk (Slowed) on Apple Music" />
+</a>
+
+<br/>
+
+<sub>Open in Apple Music</sub>
 
 </div>
+
+---
 
 <div align="center">
 
 ## ENGLISH
 
-**Hey, I'm par3a — aka linux.**
+**Hey, I'm par3a. You can also call me linux.**
 
-I'm into computers and technology, especially **Cyber Security**. I enjoy exploring tools, trying random ideas, and figuring out how things work behind the scenes.
+I'm into computers and technology, mostly **Cyber Security**. I like exploring tools, testing random ideas, and trying to understand what's happening under the hood.
 
-No big roadmap, no fancy titles, and definitely no pressure. I code because I enjoy it. If something catches my curiosity, I'll probably mess around with it, learn a thing or two, and see where it goes.
+No big ambitions written in stone. I code when I feel like it, break things, fix a few, and occasionally learn something along the way. Some days I just stare at the screen and call it a day.
 
-### WHAT I USE
+### THINGS I'VE USED
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,ruby,rust,c,cpp,cs&perline=5&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, Python, Ruby, Rust, C, C++ and C sharp" />
 
 <img src="https://skillicons.dev/icons?i=docker,cmake,bash&perline=3&theme=dark" alt="Docker, CMake and Bash" />
 
-<img src="https://img.shields.io/badge/JSON-1B263B?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
-<img src="https://img.shields.io/badge/XML-1B263B?style=for-the-badge&logo=xml&logoColor=white" alt="XML" />
-<img src="https://img.shields.io/badge/Assembly-1B263B?style=for-the-badge&logo=assemblyscript&logoColor=white" alt="Assembly" />
+<img src="https://img.shields.io/badge/JSON-172536?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
+<img src="https://img.shields.io/badge/XML-172536?style=for-the-badge&logo=xml&logoColor=white" alt="XML" />
+<img src="https://img.shields.io/badge/ASSEMBLY-172536?style=for-the-badge&logo=assemblyscript&logoColor=white" alt="Assembly" />
+<img src="https://img.shields.io/badge/SHELL-172536?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell" />
 
-### THE PLAN?
+### CURRENTLY
 
-Honestly, just exploring. I want to experiment, build small things, learn along the way, and have a good time doing it.
+No master plan. Just following whatever catches my attention. Maybe I'll build something useful, maybe it'll end up as another unfinished folder. Either way, no pressure.
 
-This repository is my little corner of GitHub — a casual intro, not a formal portfolio. More stuff might show up here as I go.
+This repo is just my little corner of GitHub. Not a portfolio, not a list of achievements. Just a small trace that I was here.
 
-<br/>
+### A FEW LINES FROM THE TERMINAL
 
-<img src="https://img.shields.io/badge/NO_BIG_PLAN-JUST_CURIOSITY-087E8B?style=for-the-badge&labelColor=07111F" alt="No big plan, just curiosity" />
+</div>
+
+```bash
+$ whoami
+linux
+
+$ current_status
+trying, somehow.
+
+$ motivation --check
+nothing returned.
+
+$ next_step
+keep going, I guess.
+```
+
+<div align="center">
+
+### CURRENT BACKGROUND TRACK
+
+<a href="https://music.apple.com/us/song/3-33-am-walk-slowed/6766895242">
+  <img src="https://img.shields.io/badge/APPLE_MUSIC-3%3A33_AM_WALK_(SLOWED)-A6B7C8?style=for-the-badge&logo=applemusic&logoColor=white&labelColor=111A27" alt="Listen to 3:33 AM Walk (Slowed) on Apple Music" />
+</a>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9A7,55:087E8B,100:07111F&height=130&section=footer" alt="Decorative footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00A896,55:12616A,100:080D18&height=125&section=footer" alt="Decorative footer" />
 
-<sub>BUILT WITH CURIOSITY · MADE FOR FUN</sub>
+<sub>NO BIG STORY. JUST A LITTLE CURIOSITY.</sub>
 
 </div>
