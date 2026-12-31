@@ -1,83 +1,51 @@
-# achi
+<div align="center">
 
-<p align="center">
-  <strong>A growing collection of small, practical Python projects.</strong>
-  <br />
-  Built to learn by building — one useful tool at a time.
-</p>
+# par3a
 
-<p align="center">
-  <a href="https://github.com/devF-all/achi/actions/workflows/markdown.yml"><img src="https://github.com/devF-all/achi/actions/workflows/markdown.yml/badge.svg" alt="Markdown quality" /></a>
-  <img src="https://img.shields.io/badge/language-Python-3776AB?logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/status-learning%20in%20public-8A2BE2" alt="Learning in public" />
-</p>
+### aka linux
+
+**Just messing around with code. Sometimes it gets interesting.**
+
+[فارسی](#فارسی) · [English](#english)
+
+</div>
 
 ---
 
-## What's inside?
+## فارسی
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [JSON Validator](projects/json_validator/) | Checks JSON input and reports useful parse errors from the command line. | Python · Standard Library · unittest |
+سلام، من **par3a** هستم؛ بیشتر با لقب **linux** شناخته می‌شم.
 
-## Quick start
+به دنیای کامپیوتر و مخصوصاً **Cyber Security** علاقه دارم. از ور رفتن با تکنولوژی‌های مختلف، امتحان کردن چیزهای جدید و فهمیدن اینکه پشت صحنه چه خبره لذت می‌برم.
 
-Clone the repository:
+با این زبان‌ها و ابزارها کار کردم:
 
-```bash
-git clone https://github.com/devF-all/achi.git
-cd achi
-```
+- **Web:** HTML, CSS, JavaScript, TypeScript
+- **Programming:** Python, Ruby, Rust (بلدم و باهاش کار می‌کنم), C++, C#, C, Assembly
+- **Other stuff:** JSON, XML, CMake, Shell, Docker
 
-Run the JSON Validator with a file:
+فعلاً هدف عجیب‌وغریب یا برنامه‌ی خاصی ندارم؛ بیشتر برای سرگرمی کد می‌زنم، چیزهای مختلف رو تست می‌کنم و هر وقت چیزی برام جالب باشه می‌رم دنبالش.
 
-```bash
-python -m projects.json_validator.json_validator path/to/data.json
-```
+این صفحه هم قراره همین‌طوری باشه: یه گوشه از چیزهایی که دوست دارم و کارهایی که انجام می‌دم.
 
-Or pipe JSON through standard input:
+---
 
-```bash
-echo '{"hello": "world"}' | python -m projects.json_validator.json_validator
-```
+## English
 
-Run the test suite:
+Hey, I'm **par3a**, also known as **linux**.
 
-```bash
-python -m unittest discover -s projects -p 'test_*.py'
-```
+I'm into computers, with a special interest in **Cyber Security**. I enjoy messing with different technologies, trying random ideas, and figuring out how things work behind the scenes.
 
-## Project principles
+Things I've worked with:
 
-- **Small and focused:** each project solves a clear problem.
-- **No unnecessary dependencies:** prefer Python's standard library when it fits.
-- **Readable first:** straightforward code, useful errors, and practical examples.
-- **Test what matters:** keep behavior verifiable as the collection grows.
+- **Web:** HTML, CSS, JavaScript, TypeScript
+- **Programming:** Python, Ruby, Rust (comfortable with it), C++, C#, C, Assembly
+- **Other stuff:** JSON, XML, CMake, Shell, Docker
 
-## Repository map
+No big goals or master plan for now. I code mostly for fun, experiment with stuff, and follow whatever catches my curiosity.
 
-```text
-achi/
-├── projects/
-│   └── json_validator/
-│       ├── json_validator.py
-│       ├── test_json_validator.py
-│       └── README.md
-├── .github/
-│   └── workflows/
-│       └── markdown.yml
-├── CONTRIBUTING.md
-└── README.md
-```
+This page is just a little corner for the things I like and the stuff I build along the way.
 
-## Contributing
+---
 
-Ideas, bug reports, and focused improvements are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
-
-## About
-
-This repository is my hands-on Python learning space. It will evolve as I build, experiment, and improve.
-
-<p align="center">
-  <sub>Made with curiosity and Python 🐍</sub>
-</p>
+<sub>Made for fun, kept here for the record. · ساخته‌شده برای سرگرمی :)</sub>
