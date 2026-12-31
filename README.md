@@ -14,8 +14,6 @@
 <br/><br/>
 
 <a href="#english">ENGLISH</a>
-&nbsp; / &nbsp;
-<a href="#فارسی">فارسی</a>
 
 </div>
 
@@ -76,63 +74,11 @@ This repo is just my little corner of GitHub. Not a portfolio, not a list of ach
 
 ---
 
-<div dir="rtl" align="right">
 
-## فارسی
 
-سلام. من **par3a** ام؛ بعضی جاها هم با اسم **linux** پیدام می‌کنید.
-
-به کامپیوتر و تکنولوژی علاقه دارم، مخصوصاً **Cyber Security**. از کشف کردن چیزهای تازه، ور رفتن با ابزارها و فهمیدن اینکه پشت صحنه‌ی سیستم‌ها چه خبره خوشم میاد.
-
-نه داستان خاصی پشتشه، نه برنامه‌ی بزرگی دارم. فعلاً کد می‌زنم، خراب می‌کنم، دوباره از اول می‌سازم و سعی می‌کنم یه چیز جدید یاد بگیرم. بعضی روزها هم فقط به صفحه خیره می‌مونم و هیچ اتفاقی نمی‌افته.
-
-## چیزهایی که باهاشون سر و کله زدم
-
-</div>
+---
 
 <div align="center">
-
-**Web**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark" alt="HTML, CSS, JavaScript and TypeScript" />
-
-**Programming languages**
-
-<img src="https://skillicons.dev/icons?i=python,ruby,rust,c,cpp,cs&theme=dark" alt="Python, Ruby, Rust, C, C++ and C sharp" />
-
-**Tools & scripting**
-
-<img src="https://skillicons.dev/icons?i=docker,cmake,bash&theme=dark" alt="Docker, CMake and Bash" />
-
-<img src="https://img.shields.io/badge/JSON-172536?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
-<img src="https://img.shields.io/badge/XML-172536?style=for-the-badge&logo=xml&logoColor=white" alt="XML" />
-<img src="https://img.shields.io/badge/ASSEMBLY-172536?style=for-the-badge&logo=assemblyscript&logoColor=white" alt="Assembly" />
-
-</div>
-
-<div dir="rtl" align="right">
-
-## وضعیت فعلی
-
-فعلاً هدف عجیب‌وغریبی ندارم. هر چیزی که توجهم رو جلب کنه، شاید تبدیل به یه پروژه‌ی کوچیک بشه؛ شاید هم نصفه‌کاره بمونه. خیلی هم قرار نیست به خودم سخت بگیرم.
-
-این ریپو هم بیشتر یه گوشه‌ی شخصی توی GitHubـه؛ نه رزومه‌ست، نه قراره چیزی رو ثابت کنه.
-
-## چیزی برای گوش دادن
-
-این روزها این ترک هم توی حال‌وهوامه:
-
-</div>
-
-<div align="center">
-
-<a href="https://music.apple.com/us/song/3-33-am-walk-slowed/6766895242">
-  <img src="https://img.shields.io/badge/APPLE_MUSIC-3%3A33_AM_WALK-A6B7C8?style=for-the-badge&logo=applemusic&logoColor=white&labelColor=111A27" alt="Listen to 3:33 AM Walk on Apple Music" />
-</a>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00A896,55:12616A,100:080D18&height=125&section=footer" alt="Decorative footer" />
 
 <sub>NO BIG STORY. JUST A LITTLE CURIOSITY.</sub>
 
