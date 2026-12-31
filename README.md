@@ -13,9 +13,64 @@
 
 <br/><br/>
 
-<a href="#فارسی">فارسی</a>
-&nbsp; / &nbsp;
 <a href="#english">ENGLISH</a>
+&nbsp; / &nbsp;
+<a href="#فارسی">فارسی</a>
+
+</div>
+
+---
+
+<div align="center">
+
+## ENGLISH
+
+</div>
+
+Hey, I'm **par3a**. You can also call me **linux**.
+
+I'm into computers and technology, mostly **Cyber Security**. I like exploring tools, testing random ideas, and trying to understand what's happening under the hood.
+
+No big ambitions written in stone. I code when I feel like it, break things, fix a few, and occasionally learn something along the way. Some days I just stare at the screen and call it a day.
+
+### THINGS I'VE USED
+
+**Web**
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark" alt="HTML, CSS, JavaScript and TypeScript" />
+</p>
+
+**Programming languages**
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,ruby,rust,c,cpp,cs&theme=dark" alt="Python, Ruby, Rust, C, C++ and C sharp" />
+</p>
+
+**Tools & scripting**
+
+<p>
+<img src="https://skillicons.dev/icons?i=docker,cmake,bash&theme=dark" alt="Docker, CMake and Bash" />
+<img src="https://img.shields.io/badge/JSON-172536?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
+<img src="https://img.shields.io/badge/XML-172536?style=for-the-badge&logo=xml&logoColor=white" alt="XML" />
+<img src="https://img.shields.io/badge/ASSEMBLY-172536?style=for-the-badge&logo=assemblyscript&logoColor=white" alt="Assembly" />
+</p>
+
+### CURRENTLY
+
+No master plan. Just following whatever catches my attention. Maybe I'll build something useful, maybe it'll end up as another unfinished folder. Either way, no pressure.
+
+This repo is just my little corner of GitHub. Not a portfolio, not a list of achievements. Just a small trace that I was here.
+
+### CURRENT BACKGROUND TRACK
+
+<div align="center">
+
+<a href="https://music.apple.com/us/song/3-33-am-walk-slowed/6766895242">
+  <img src="https://img.shields.io/badge/APPLE_MUSIC-3%3A33_AM_WALK-A6B7C8?style=for-the-badge&logo=applemusic&logoColor=white&labelColor=111A27" alt="Listen to 3:33 AM Walk on Apple Music" />
+</a>
+
+<br/><br/>
 
 </div>
 
@@ -23,7 +78,7 @@
 
 <div dir="rtl" align="right">
 
-## یه معرفی کوتاه
+## فارسی
 
 سلام. من **par3a** ام؛ بعضی جاها هم با اسم **linux** پیدام می‌کنید.
 
@@ -37,16 +92,21 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,ruby,rust,c,cpp,cs&perline=5&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, Python, Ruby, Rust, C, C++ and C sharp" />
+**Web**
 
-<img src="https://skillicons.dev/icons?i=docker,cmake,bash&perline=3&theme=dark" alt="Docker, CMake and Bash" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark" alt="HTML, CSS, JavaScript and TypeScript" />
 
-<br/>
+**Programming languages**
+
+<img src="https://skillicons.dev/icons?i=python,ruby,rust,c,cpp,cs&theme=dark" alt="Python, Ruby, Rust, C, C++ and C sharp" />
+
+**Tools & scripting**
+
+<img src="https://skillicons.dev/icons?i=docker,cmake,bash&theme=dark" alt="Docker, CMake and Bash" />
 
 <img src="https://img.shields.io/badge/JSON-172536?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
 <img src="https://img.shields.io/badge/XML-172536?style=for-the-badge&logo=xml&logoColor=white" alt="XML" />
 <img src="https://img.shields.io/badge/ASSEMBLY-172536?style=for-the-badge&logo=assemblyscript&logoColor=white" alt="Assembly" />
-<img src="https://img.shields.io/badge/SHELL-172536?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell" />
 
 </div>
 
@@ -58,28 +118,6 @@
 
 این ریپو هم بیشتر یه گوشه‌ی شخصی توی GitHubـه؛ نه رزومه‌ست، نه قراره چیزی رو ثابت کنه.
 
-## چند خط از ترمینال
-
-</div>
-
-```bash
-$ whoami
-linux
-
-$ current_status
-trying, somehow.
-
-$ motivation --check
-nothing returned.
-
-$ next_step
-keep going, I guess.
-```
-
-<div dir="rtl" align="right">
-
-گاهی فقط همین‌قدر؛ سیستم روشنه، ترمینال بازه، ولی آدم دقیقاً نمی‌دونه دنبال چیه.
-
 ## چیزی برای گوش دادن
 
 این روزها این ترک هم توی حال‌وهوامه:
@@ -89,68 +127,7 @@ keep going, I guess.
 <div align="center">
 
 <a href="https://music.apple.com/us/song/3-33-am-walk-slowed/6766895242">
-  <img src="https://img.shields.io/badge/APPLE_MUSIC-3%3A33_AM_WALK_(SLOWED)-A6B7C8?style=for-the-badge&logo=applemusic&logoColor=white&labelColor=111A27" alt="Listen to 3:33 AM Walk (Slowed) on Apple Music" />
-</a>
-
-<br/>
-
-<sub>Open in Apple Music</sub>
-
-</div>
-
----
-
-<div align="center">
-
-## ENGLISH
-
-**Hey, I'm par3a. You can also call me linux.**
-
-I'm into computers and technology, mostly **Cyber Security**. I like exploring tools, testing random ideas, and trying to understand what's happening under the hood.
-
-No big ambitions written in stone. I code when I feel like it, break things, fix a few, and occasionally learn something along the way. Some days I just stare at the screen and call it a day.
-
-### THINGS I'VE USED
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,ruby,rust,c,cpp,cs&perline=5&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, Python, Ruby, Rust, C, C++ and C sharp" />
-
-<img src="https://skillicons.dev/icons?i=docker,cmake,bash&perline=3&theme=dark" alt="Docker, CMake and Bash" />
-
-<img src="https://img.shields.io/badge/JSON-172536?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
-<img src="https://img.shields.io/badge/XML-172536?style=for-the-badge&logo=xml&logoColor=white" alt="XML" />
-<img src="https://img.shields.io/badge/ASSEMBLY-172536?style=for-the-badge&logo=assemblyscript&logoColor=white" alt="Assembly" />
-<img src="https://img.shields.io/badge/SHELL-172536?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell" />
-
-### CURRENTLY
-
-No master plan. Just following whatever catches my attention. Maybe I'll build something useful, maybe it'll end up as another unfinished folder. Either way, no pressure.
-
-This repo is just my little corner of GitHub. Not a portfolio, not a list of achievements. Just a small trace that I was here.
-
-### A FEW LINES FROM THE TERMINAL
-
-</div>
-
-```bash
-$ whoami
-linux
-
-$ current_status
-trying, somehow.
-
-$ motivation --check
-nothing returned.
-
-$ next_step
-keep going, I guess.
-```
-
-<div align="center">
-
-### CURRENT BACKGROUND TRACK
-
-<a href="https://music.apple.com/us/song/3-33-am-walk-slowed/6766895242">
-  <img src="https://img.shields.io/badge/APPLE_MUSIC-3%3A33_AM_WALK_(SLOWED)-A6B7C8?style=for-the-badge&logo=applemusic&logoColor=white&labelColor=111A27" alt="Listen to 3:33 AM Walk (Slowed) on Apple Music" />
+  <img src="https://img.shields.io/badge/APPLE_MUSIC-3%3A33_AM_WALK-A6B7C8?style=for-the-badge&logo=applemusic&logoColor=white&labelColor=111A27" alt="Listen to 3:33 AM Walk on Apple Music" />
 </a>
 
 <br/><br/>
