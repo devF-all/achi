@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:080D18,35:142438,70:12616A,100:00A896&text=par3a&fontColor=E9F7F5&fontSize=76&fontAlignY=42&desc=aka%20linux%20%2F%20somewhere%20between%20curiosity%20and%20 insomnia&descSize=15&descAlignY=65&animation=fadeIn" alt="par3a — aka linux" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:080D18,35:142438,70:12616A,100:00A896&text=par3a&fontColor=E9F7F5&fontSize=76&fontAlignY=42&desc=aka%20linux%20%2F%20somewhere%20between%20curiosity%20and%20insomnia&descSize=15&descAlignY=65&animation=fadeIn" alt="par3a — aka linux" />
 
 <br/>
 
